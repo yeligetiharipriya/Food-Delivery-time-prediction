@@ -1,0 +1,101 @@
+/* Apply background image to the entire page */
+body {
+    background-image: url("D:/haripriya ml/static/WhatsApp Image 2024-10-20 at 15.32.41_f427a221.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: #333; 
+}
+
+
+.container {
+    background-color: rgba(255, 255, 255, 0.9); 
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15); 
+    max-width: 600px;
+    margin: 100px auto; 
+    text-align: left;  
+}
+
+
+input {
+    width: 90%;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: #f9f9f9;
+}
+
+
+button {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Add styling for entered data and results */
+.entered-data h2, .result h2 {
+    margin-top: 20px;
+    color: #444;
+    font-size: 24px;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.entered-data p, .result p {
+    font-size: 18px;
+    margin: 8px 0;
+    color: #555;
+}
+
+/* Link back to the form */
+a {
+    display: inline-block;
+    margin-top: 30px;
+    font-size: 16px;
+    text-decoration: none;
+    color: #4CAF50;
+    border: 2px solid #4CAF50;
+    padding: 10px 25px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    button {
+        font-size: 16px;
+    }
+}

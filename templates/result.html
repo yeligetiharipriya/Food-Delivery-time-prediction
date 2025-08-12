@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Prediction Results</h1>
+
+        <div class="entered-data">
+            <p><strong>Age:</strong> {{ age }}</p>
+            <p><strong>Rating:</strong> {{ rating }}</p>
+            <p><strong>Distance:</strong> {{ distance }} km</p>
+            <p><strong>Pickup Delay:</strong> {{ delay }} min</p>
+            <p><strong>Vehicle Condition:</strong> {{ vehicle_condition }}</p>
+            <p><strong>Order Hour:</strong> {{ order_hour }}</p>
+
+            <!-- Map the numeric day code to its corresponding day name -->
+            <p><strong>Order Day of Week:</strong> 
+                {% if order_day_of_week == 0 %} Monday
+                {% elif order_day_of_week == 1 %} Tuesday
+                {% elif order_day_of_week == 2 %} Wednesday
+                {% elif order_day_of_week == 3 %} Thursday
+                {% elif order_day_of_week == 4 %} Friday
+                {% elif order_day_of_week == 5 %} Saturday
+                {% elif order_day_of_week == 6 %} Sunday
+                {% else %} Unknown
+                {% endif %}
+            </p>
+        </div>
+
+        <div class="result">
+            <h2>Random Forest Prediction</h2>
+            <p>{{ rf_result }}</p>
+        </div>
+
+        <div class="result">
+            <h2>XGBoost Prediction</h2>
+            <p>{{ xgb_result }}</p>
+        </div>
+
+        <a href="/">Make another prediction</a>
+    </div>
+</body>
+</html>
